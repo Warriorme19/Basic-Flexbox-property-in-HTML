@@ -1,0 +1,52 @@
+<!-- Flexbox-->
+
+<html>
+    <head>
+        <style>
+            .box1{
+                background-color:red;
+                
+                border: 2px solid black;
+                width:100px;
+                height:100px;
+                text-align: center;
+               
+            }
+             .box2{
+                background-color:yellow;
+                
+                border: 2px solid black;
+                width:100px;
+                height:100px;
+                text-align: center;
+            }
+             .box3{
+                background-color:pink;
+                
+                border: 2px solid black;
+                width:100px;
+                height:100px;
+                text-align: center;
+            }
+            .flexcontainer{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+        </style>
+    </head>
+<body>
+<h1 style="text-align:center;">Flex boxes</h1>
+<div  class="flexcontainer">
+    <div class="box1">
+        1
+    </div>
+    <div class="box2">
+        2
+    </div>
+    <div class="box3">
+        3
+    </div>
+</div>
+</body>
+</html>
